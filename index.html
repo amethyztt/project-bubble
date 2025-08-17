@@ -2,105 +2,37 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Project Bubble</title>
+  <title>Project Bubble - Home</title>
   <style>
-    body {
-      margin: 0;
-      font-family: Tahoma, sans-serif;
-      background-color: #e1e1e1;
-    }
-    header {
-      background: #2d6cdf;
-      color: white;
-      padding: 15px;
-      text-align: center;
-      font-size: 24px;
-      font-weight: bold;
-    }
-    nav {
-      background: #1c4a99;
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      padding: 10px;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    nav a:hover {
-      text-decoration: underline;
-    }
-    main {
-      display: flex;
-      justify-content: space-between;
-      padding: 20px;
-    }
-    .content {
-      flex: 3;
-      background: white;
-      padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    }
-    .sidebar {
-      flex: 1;
-      margin-left: 20px;
-    }
-    .card {
-      background: white;
-      padding: 15px;
-      margin-bottom: 20px;
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    }
-    footer {
-      text-align: center;
-      background: #2d6cdf;
-      color: white;
-      padding: 10px;
-      margin-top: 20px;
-    }
+    body { font-family: Arial, sans-serif; background:#e0e0e0; margin:0; }
+    header { background:#2a5aa3; color:white; padding:15px; display:flex; align-items:center; gap:15px; }
+    header img { height:60px; }
+    .navbar { background:#ddd; padding:10px; }
+    .navbar a { margin-right:15px; text-decoration:none; color:#333; font-weight:bold; }
+    .content { padding:20px; }
+    .news { background:white; border:1px solid #ccc; padding:10px; margin-bottom:10px; }
   </style>
 </head>
 <body>
-  <header>Project Bubble</header>
-  <nav>
+  <header>
+    <img src="logo.png" alt="Project Bubble Logo">
+    <span style="font-size:24px; font-weight:bold;">Project Bubble</span>
+  </header>
+  <div class="navbar">
     <a href="index.html">Home</a>
     <a href="community.html">Community</a>
     <a href="games.html">Games</a>
     <a href="catalog.html">Catalog</a>
     <a href="about.html">About</a>
-  </nav>
-  <main>
-    <div class="content">
-      <h2>Welcome to Project Bubble!</h2>
-      <p>A revival-inspired community celebrating the classic era of online creativity. Join us to relive the magic of building, sharing, and connecting—without limits.</p>
-      <button style="padding:10px 20px; background:#2d6cdf; color:white; border:none; border-radius:6px; cursor:pointer;">Register Now</button>
+  </div>
+  <div class="content">
+    <h2>Welcome to Project Bubble!</h2>
+    <div class="news">
+      <strong>News:</strong> Project Bubble is live! Explore classic-inspired games and community features.
     </div>
-    <aside class="sidebar">
-      <div class="card">
-        <h3>Latest News</h3>
-        <ul>
-          <li>✨ Project Bubble has launched!</li>
-          <li>👥 Forums opening soon</li>
-          <li>🎮 Classic-inspired games showcase in progress</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Login</h3>
-        <form>
-          <input type="text" placeholder="Username" style="width:100%; padding:8px; margin-bottom:10px;">
-          <input type="password" placeholder="Password" style="width:100%; padding:8px; margin-bottom:10px;">
-          <button type="submit" style="width:100%; padding:10px; background:#1c4a99; color:white; border:none; border-radius:6px;">Login</button>
-        </form>
-      </div>
-    </aside>
-  </main>
-  <footer>
-    © 2025 Project Bubble - A fan-made revival-inspired community. Not affiliated with Roblox.
-  </footer>
+    <div class="news">
+      <strong>Update:</strong> The catalog and games pages are now open. Check them out!
+    </div>
+  </div>
 </body>
 </html>
